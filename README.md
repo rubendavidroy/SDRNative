@@ -4,8 +4,6 @@ A library for direct control of SDR hardware, raw IQ sampling,
 DVB-T transport stream reception, w/ low-level device access.
 Provides tuning, synchronous and asynchronous capture.
 
-Currently supports RTL2832U USB receivers with R820T-family tuners.
-
 Requires CMake 3.20+, C11 and libusb 1.0 for hardware access.
 
 ```sh
@@ -24,6 +22,14 @@ under [examples/](examples/). Hardware limits are listed in
 Python and Node.js package usage is documented in their respective
 [Python](bindings/python/README.md) and [Node.js](bindings/node/README.md) READMEs.
 
+### Featured Demos
+
+This library can finally allow MacOS users to view DVB-T natively on an RTL-SDR, and a demo TV viewing app will be released soon. This message will be updated when it does.
+This also works on Windows and has been easier to use than existing solutions.
+
+### Limitations
+
 DVB-T2 is not supported (yet!).
+Currently supports RTL2832U USB receivers with R820T-family tuners, as only such has been tested on thus far.
 
 MPL-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
