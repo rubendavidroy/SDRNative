@@ -24,7 +24,7 @@ Python and Node.js package usage is documented in their respective
 
 ### Featured Demos
 
-This library can finally allow MacOS users to view DVB-T natively on an RTL-SDR, and a demo TV viewing app will be released soon. This message will be updated when it does.
+This library can allow MacOS users to view DVB-T natively on an RTL-SDR, and a demo TV viewing app will be released soon. This message will be updated when it does.
 This also works on Windows and has been easier to use than existing solutions.
 
 ### Limitations
